@@ -1,5 +1,9 @@
 # Work log
 
+## 14 December 2026: Publish the presentation page
+
+Enabled GitHub Pages from the main branch and added the presentation link to the README.
+
 ## 14 December 2026: Update the GitHub introduction
 
 Rewrote the README introduction to describe the keynote's subject and themes rather than its slide count and presentation logistics.

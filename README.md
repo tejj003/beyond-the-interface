@@ -4,6 +4,8 @@
 
 Through practical examples, the talk considers what happens when tasks move across apps, interfaces adapt and agents act on people's behalf. It looks at permission, trust, testing and human judgment, then offers ways for designers to put these ideas into practice and show their work in a portfolio.
 
+[Open the presentation](https://tejj003.github.io/beyond-the-interface/)
+
 ## Present
 
 Open `index.html` in a desktop browser. The deck and its images work offline. An internet connection is needed to follow source links.
