@@ -1,6 +1,8 @@
 # Beyond the Interface
 
-Editable IxDF keynote by Tejj. The 22 slides run for 60 minutes, including 10 minutes of Q&A. The research cutoff is 12 December 2026. Four recap slides cover research, global creative tools, design systems and interaction patterns. The closing section covers practical workflows and portfolio evidence.
+**Beyond the Interface: The Role of a Designer in 2027** is a keynote by Tejj for Interaction Design Foundation Hyderabad. It explores how AI and agents are changing the way digital products are designed, built and experienced.
+
+Through practical examples, the talk considers what happens when tasks move across apps, interfaces adapt and agents act on people's behalf. It looks at permission, trust, testing and human judgment, then offers ways for designers to put these ideas into practice and show their work in a portfolio.
 
 ## Present
 

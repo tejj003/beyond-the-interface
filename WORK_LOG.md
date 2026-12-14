@@ -1,5 +1,9 @@
 # Work log
 
+## 14 December 2026: Update the GitHub introduction
+
+Rewrote the README introduction to describe the keynote's subject and themes rather than its slide count and presentation logistics.
+
 ## 14 December 2026: Publish the presentation
 
 Created the public GitHub repository at https://github.com/tejj003/beyond-the-interface for the presentation and its editable source files.
