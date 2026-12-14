@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d10">
+  <meta name="description" content="An IxDF keynote on product design in 2027, with evidence, forecasts and practical AI workflows.">
+  <title>Beyond the Interface — IxDF keynote</title>
+  <link rel="stylesheet" href="styles.css?v=47">
+  <script src="glyphs.js" defer></script>
+  <script src="deck.js" defer></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="masthead">
+      <a class="brand" href="#opening"><span class="brand-mark" aria-hidden="true"></span>Beyond the Interface</a>
+      <span class="mast-detail">IxDF keynote <span class="mast-divider"></span> Tejj</span>
+    </header>
+
+    <main id="stage" class="stage" aria-label="Keynote slides">
+      <!-- Edit each slide and its notes here. Minutes and section names also drive the slide index. -->
+
+      <article class="slide cover dark" id="opening" data-section="Opening" data-minutes="1" aria-labelledby="h-opening">
+        <div class="cover-copy">
+          <p class="folio">Interaction Design Foundation Hyderabad</p>
+          <div class="cover-title">
+            <h1 id="h-opening"><span class="cover-line">Beyond the</span> <span class="cover-line">Interface<span class="accent">.</span></span></h1>
+            <p class="cover-sub">The Role of a Designer in 2027</p>
+          </div>
+          <div class="cover-end">
+            <p class="cover-byline">Tejj</p>
+            <time class="cover-date" datetime="2026-12-20">20 December 2026</time>
+          </div>
+        </div>
+        <figure class="cover-art">
+          <img src="assets/cover-human-interface.jpg" alt="A human hand reaching toward a glowing point in a blue geometric field." fetchpriority="high">
+        </figure>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Open.</strong> “Imagine you need access to a file before a deadline. You send a request. The screen says ‘sent’, but the owner has left the team. What happens next?”</p>
+          <p>“AI can help us make a polished screen quickly. But someone still has to decide what ‘sent’ means, who can approve the request, and what the person can do when the process gets stuck. That is where this talk begins.”</p>
+          <p>“We’ll look at what changed in 2026, explore what it might mean for designers in 2027, and finish with practical ways to experiment. We’ll leave ten minutes for questions.”</p>
+          <p><strong>Next.</strong> “First, a little about me.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper speaker-intro" id="about-tejj" data-section="Opening" data-minutes="1" aria-labelledby="h-about-tejj">
+        <p class="folio">About the speaker</p>
+        <div class="slide-body">
+          <div class="speaker-copy">
+            <h2 id="h-about-tejj">Tejj<span class="speaker-accent">.</span></h2>
+            <p class="speaker-role">Data artist, author, founder and product designer.</p>
+            <p class="speaker-summary">Formerly at Microsoft, designing for Windows and Health AI. Now exploring Physical AI and human third spaces.</p>
+            <ul class="speaker-work">
+              <li>Bestselling author of Nodes of Wisdom</li>
+              <li>Creator and host of Nodes of Design</li>
+              <li>Founder of Creativee Community</li>
+            </ul>
+          </div>
+          <figure class="speaker-portrait">
+            <img src="assets/tejj-portrait.webp" alt="Tejj in profile, surrounded by hand-drawn illustrations about design and creativity.">
+          </figure>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Introduce yourself.</strong> “Hi, I’m Tejj. I’m a product designer, data artist, author and founder. I spent over five years at Microsoft, working on Windows and Health AI. These days I’m exploring Physical AI and human third spaces.”</p>
+          <p>“I also wrote <em>Nodes of Wisdom</em>, host the <em>Nodes of Design</em> podcast, and founded Creativee Community. Across all of that work, I keep coming back to the same question: how can technology serve people better?”</p>
+          <p><strong>Next.</strong> “Let’s start with something we’ve all noticed: making a first draft has become much faster.”</p>
+          <details>
+          <summary>Full biography for reference</summary>
+          <p>Tejj is a data artist, bestselling author, founder, and award-winning product designer working at the intersection of design, technology, art, and human behaviour. With over a decade of experience, he has shaped digital experiences for Fortune 500 companies and high-growth startups. He is currently exploring Physical AI and reimagining human third spaces through his entrepreneurial and creative pursuits.</p>
+          <p>Previously at Microsoft, Tejj spent over five years shaping experiences across Windows and Health AI, designing for scale, accessibility, and the evolving relationship between humans and technology. His work spans intelligent digital ecosystems, human-centred AI, and patented innovations in design and technology.</p>
+          <p>Beyond his professional practice, Tejj is the bestselling author of <em>Nodes of Wisdom</em> and the creator and host of <em>Nodes of Design</em>, one of India's leading design podcasts, reaching audiences across 60+ countries with over 120 episodes. As the founder of Creativee Community, he champions the belief that creativity is not a privilege but a fundamental human ability. He has mentored over 1,000 creatives globally and has been invited to speak at prominent industry and academic forums, including UXDG, Microsoft Design Week, and the IITs.</p>
+          <p>Deeply committed to making technology and creative education more accessible, Tejj is actively democratizing AI literacy across Telugu-speaking communities, with his educational content garnering millions of views.</p>
+          <p>His interests extend beyond the digital world into experimental art, community building, and the exploration of human connection. When he is not imagining new possibilities at the intersection of humanity and technology, you will likely find him creating art or perfecting his swing on the golf course.</p>
+          </details>
+        </aside>
+      </article>
+
+      <article class="slide paper metrics" id="speed" data-section="2026 recap" data-minutes="3" aria-labelledby="h-speed">
+        <p class="folio">01 / 2026 recap</p>
+        <div class="slide-body">
+          <h2 id="h-speed">Drafting got faster.</h2>
+          <div class="figures">
+            <section><p class="data-label">Survey / 906 digital designers</p><strong>89<span>%</span></strong><p>said AI helped them work faster.</p></section>
+            <section><p class="data-label">Heuristic review / 3 tools</p><strong>138</strong><p>AI-generated screens reviewed. Recovery and help were weak spots.</p></section>
+          </div>
+        </div>
+        <footer class="slide-foot"><a href="https://www.figma.com/blog/state-of-the-designer-2026/" target="_blank" rel="noopener">Figma and NewtonX / Feb 2026</a><a href="https://doi.org/10.1145/3772363.3799002" target="_blank" rel="noopener">CHI extended abstract / Apr 2026</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “The first change is speed. In a Figma and NewtonX survey of 906 digital designers, 89% said AI helped them work faster. That’s what people reported; the study didn’t measure their actual cycle times.”</p>
+          <p>“A separate CHI study reviewed 138 AI-generated screens. Familiar visual patterns often held up, but help and recovery were weaker. It was an expert review of static, single-prompt outputs, not a test of people completing tasks.”</p>
+          <p><strong>Ask.</strong> “When a polished draft arrives sooner, what do we need to review sooner?” Take a couple of answers. Emphasize the difference between time to a first draft and time to an approved decision.</p>
+          <p><strong>Next.</strong> “The tools are also changing what we can do with that first draft.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper photo-spread" id="figma-year" data-section="2026 recap" data-minutes="3" aria-labelledby="h-figma-year">
+        <p class="folio">2026 recap / Creative tools</p>
+        <div class="slide-body spread ">
+          <div class="spread-left"><h2 id="h-figma-year">AI drafts became easier to edit.</h2><dl class="ledger release-ledger">
+              <div><dt>Claude Design</dt><dd>Interactive prototypes</dd></div>
+              <div><dt>Adobe Firefly</dt><dd>A canvas for raster, vector and motion</dd></div>
+              <div><dt>Canva Cora</dt><dd>Native Canva designs</dd></div>
+            </dl></div>
+          <div class="spread-right"><figure class="editorial-image creative-tools-art"><img src="assets/human-ai-artwork.jpg" alt="A robotic figure and a human reaching toward one another in a classical painting-inspired scene."></figure></div>
+        </div>
+        <footer class="slide-foot"><a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/" target="_blank" rel="noopener">Canva / Cora</a><a href="https://www.anthropic.com/news/claude-design-anthropic-labs" target="_blank" rel="noopener">Anthropic / Claude Design</a><a href="https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control" target="_blank" rel="noopener">Adobe / MAX 2026</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Generation isn’t just producing a flat image anymore. Claude Design’s research preview explored interactive prototypes, Adobe announced expanded creative workflows, and Canva began rolling out Cora with editable Canva designs. These are different releases with different levels of availability.”</p>
+          <p>“Why does editability matter? Imagine approving a campaign, then needing to change only the image crop. If that small change also alters the type or layout, the draft creates more work instead of saving it.”</p>
+          <p><strong>Try this.</strong> “Take something your team has made. Ask a tool to change one line, one brand rule and one behavior. What stays intact? Can a teammate still edit it?”</p>
+          <p><strong>Next.</strong> “And now agents are getting access not just to drafts, but to the design systems around them.”</p>
+          <p class="note-credit">Photograph by <a href="https://unsplash.com/photos/v-AACgiF_PQ" target="_blank" rel="noopener">E Vos</a> / Unsplash.</p>
+        </aside>
+      </article>
+
+      <article class="slide dark design-access" id="figma-december" data-section="2026 recap" data-minutes="3" aria-labelledby="h-figma-dec">
+        <p class="folio">2026 recap / Design systems</p>
+        <div class="slide-body">
+          <h2 id="h-figma-dec">Agents got access to design work.</h2>
+          <dl class="access-list">
+            <div><dt>Google Stitch</dt><dd>Carry design rules between tools.</dd></div>
+            <div><dt>Penpot</dt><dd>Work across files and read design tokens.</dd></div>
+            <div><dt>Figma</dt><dd>Create and edit wired prototypes.</dd></div>
+          </dl>
+        </div>
+        <footer class="slide-foot"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/" target="_blank" rel="noopener">Google Labs / Stitch</a><a href="https://penpot.app/release-notes/2-20-harder-better-faster-stronger" target="_blank" rel="noopener">Penpot / 2.20</a><a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma / release notes</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “These tools are starting to work with more of our design context. Stitch can carry written design rules; Penpot expanded what its MCP server can reach and added a way to read tokens; Figma’s agents can work with wired prototypes.”</p>
+          <p>“MCP is one way an external tool can connect to files and actions it has permission to use. Access is useful, but it does not automatically tell the agent why a rule exists or when to apply it.”</p>
+          <p><strong>Example.</strong> “Give two tools the same rule for a component. Ask both to handle the same edge case. Do they preserve keyboard focus and recovery, or only match the visual style?”</p>
+          <p><strong>Next.</strong> “So far we’ve talked about how teams make things. What is changing in the experience people actually use?”</p>
+          <p><a href="https://www.figma.com/blog/the-figma-agent-is-here/" target="_blank" rel="noopener">Figma / May agent beta</a> · <a href="https://help.figma.com/hc/en-us/articles/42614902212887-AI-credit-updates-FAQ" target="_blank" rel="noopener">October general availability</a> · <a href="https://s206.q4cdn.com/973901332/files/content_files/Q3_26-Figma-Press-Release.pdf#page=2" target="_blank" rel="noopener">Code Layers rollout</a></p>
+        </aside>
+      </article>
+
+      <article class="slide paper atlas" id="outside-figma" data-section="2026 recap" data-minutes="3" aria-labelledby="h-outside">
+        <p class="folio">2026 recap / Interaction design</p>
+        <div class="slide-body">
+          <h2 id="h-outside">What changed in the interface?</h2>
+          <ul class="interaction-atlas">
+            <li><figure class="atlas-visual source-visual" aria-hidden="true"><span>↗</span></figure><h3>Show the source</h3><p>GOV.UK Chat links to official guidance.</p></li>
+            <li><figure class="atlas-visual voice-visual" aria-hidden="true"><span>▂ ▅ ▇ ▃ ▆</span></figure><h3>Support voice</h3><p>BHASHINI translated speech live.</p></li>
+            <li><figure class="atlas-visual control-visual" aria-hidden="true"><span>☑</span></figure><h3>Offer a control</h3><p>A2UI lets agents return interactive forms.</p></li>
+          </ul>
+        </div>
+        <footer class="slide-foot"><a href="https://gds.blog.gov.uk/2026/05/14/gov-uk-chat-launches/" target="_blank" rel="noopener">GDS / GOV.UK Chat</a><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322621&amp;lang=1&amp;reg=3" target="_blank" rel="noopener">India MeitY / BHASHINI</a><a href="https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/" target="_blank" rel="noopener">Google Developers / A2UI 1.0</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Here are three different interaction patterns, not three versions of the same chatbot.”</p>
+          <p>“GOV.UK Chat links answers to official guidance, so people can check the source. BHASHINI’s Shrutlekh was used for live English-Spanish translation in a specific public-sector session. Google’s A2UI lets a host render an agent-described interface using its own components.”</p>
+          <p>“Each raises a design question. Can I check the advice? Can I correct a misunderstood name or number? Are the controls and confirmation still predictable?”</p>
+          <p><strong>Next.</strong> “These examples take us beyond a single screen. So who designs what happens before, during and after an action?”</p>
+          <p><a href="https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government/" target="_blank" rel="noopener">GDS / What the pilot taught the design and research team</a></p>
+        </aside>
+      </article>
+
+      <article class="slide dark turn chapter-blue" id="thesis" data-section="2027 outlook" data-minutes="1" aria-labelledby="h-thesis">
+        <p class="folio">02 / 2027 outlook</p>
+        <div class="slide-body">
+          <div class="turn-header"><h2 id="h-thesis">Who designs what happens next?</h2></div>
+          <ul class="closing-prompts">
+            <li>Understand what people want.</li>
+            <li>Give them control.</li>
+            <li>Show what happened.</li>
+          </ul>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Pause.</strong> “Who designs what happens next?”</p>
+          <p>“Think about sending an invoice. Someone chooses the recipient, checks the details, decides whether to send, and may need to find the result later. That is a journey, not just a button.”</p>
+          <p>“I’ll share five possibilities for 2027: more explicit design rules, journeys across apps, adaptive interfaces, permission boundaries and testing in real-world conditions. These are bets to test, not guaranteed predictions.”</p>
+          <p><strong>Next.</strong> “Let’s start with the rules an agent might need.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper forecast" id="workable-rules" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-rules">
+        <p class="folio">2027 forecast / Design systems</p>
+        <div class="slide-body">
+          <div class="rules-intro">
+            <h2 id="h-rules">Design systems may teach agents how to behave.</h2>
+            <p class="forecast-lead">Document decision rules alongside components, not just how they look.</p>
+          </div>
+          <div class="forecast-example">
+            <p class="forecast-caption">Example: an export</p>
+            <div class="forecast-pair">
+              <div><h3>File is still processing</h3><p>Show “Preparing export”.</p></div>
+              <div><h3>File is ready</h3><p>Show “Ready to download” only when the file exists.</p></div>
+            </div>
+          </div>
+        </div>
+        <footer class="slide-foot"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/" target="_blank" rel="noopener">Signal / Stitch DESIGN.md</a><a href="https://help.figma.com/hc/en-us/articles/43663368947863-What-s-new-from-Config-India-2026" target="_blank" rel="noopener">Signal / Figma library guidelines</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “A design system usually tells us what a component looks like. Increasingly, it may also need to tell people and agents when to use it.”</p>
+          <p>“Take an export. While the file is processing, say ‘Preparing export’. Only say ‘Ready to download’ when the file actually exists. The visual component alone doesn’t explain that condition.”</p>
+          <p><strong>Try it.</strong> “Choose a component your team often misuses. Write one rule for when it applies and one example of when it doesn’t. Add a test and an owner.” Stitch’s DESIGN.md and Figma’s library guidelines are signals in this direction, not proof that one format will win.</p>
+          <p><strong>Next.</strong> “But even a good rule inside one product isn’t enough when the task continues somewhere else.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper forecast" id="outside-the-app" data-section="2027 outlook" data-minutes="3" aria-labelledby="h-surfaces">
+        <p class="folio">2027 forecast / Across apps</p>
+        <div class="slide-body">
+          <div class="cross-app-intro">
+            <h2 id="h-surfaces">Tasks may move across apps.</h2>
+            <p class="forecast-lead">People need to find the status and next step, even after they leave the conversation.</p>
+          </div>
+          <div class="cross-app-example">
+            <p class="cross-app-caption">One file access request</p>
+            <ol class="cross-app-path">
+              <li><h3>In chat</h3><p>Ask for access.</p></li>
+              <li><h3>In the file service</h3><p>Wait for the owner’s approval.</p></li>
+              <li><h3>Later</h3><p>Find the request and check its status.</p></li>
+            </ol>
+          </div>
+        </div>
+        <footer class="slide-foot"><a href="https://jirareleases.atlassian.com/announcements/turn-conversations-and-content-into-jira-work-without-switching-tools" target="_blank" rel="noopener">Signal / Atlassian, 20 Feb 2026</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Remember the file request from the opening? It might start in a chat, move to a file service for approval, and need attention again hours later. That example is fictional, but the broader shift is real: Atlassian, for example, introduced ways to create Jira work from connected conversations.”</p>
+          <p>“The design challenge is continuity. Was the request created? Is it waiting for approval? Where can I find it after I close the chat? If the service times out, check whether the request exists before asking someone to retry.”</p>
+          <p><strong>Ask.</strong> “If the original conversation disappeared, could the person still find the status and the next step?”</p>
+          <p><strong>Next.</strong> “A journey may move across apps, and the interface within each step may also change.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper blue-wash forecast" id="adaptive-ui" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-adaptive">
+        <p class="folio">2027 forecast / Adaptive interfaces</p>
+        <div class="slide-body">
+          <h2 id="h-adaptive">Interfaces may adapt to the task.</h2>
+          <p class="forecast-lead">The layout can change. Important controls should remain predictable.</p>
+          <div class="forecast-example">
+            <p class="forecast-caption">Example: scheduling a review</p>
+            <div class="forecast-pair">
+              <div><h3>Compare times</h3><p>Show available dates side by side.</p></div>
+              <div><h3>Send the invite</h3><p>Review recipients and confirm before sending.</p></div>
+            </div>
+          </div>
+        </div>
+        <footer class="slide-foot"><a href="https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/" target="_blank" rel="noopener">Signal / Google A2UI 1.0, 11 Nov 2026</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “An interface may adapt to the task instead of always showing the same screen. A2UI is one example of tooling for this; how widely teams will use it, and where it helps, remains open.”</p>
+          <p>“If I’m comparing meeting times, show the available dates side by side. If I’m about to send an invitation, give me a predictable way to review recipients and confirm. The layout can change; the important controls should still make sense.”</p>
+          <p><strong>Try it.</strong> “Design two ways to support the same task. Then test what happens if required information is missing. Can someone still navigate by keyboard and find a clear next step?”</p>
+          <p><strong>Next.</strong> “That brings us to the most important question: when can the agent act, and when should it ask?”</p>
+        </aside>
+      </article>
+
+      <article class="slide dark permission forecast" id="permission" data-section="2027 outlook" data-minutes="3" aria-labelledby="h-permission">
+        <p class="folio">2027 forecast / Permission</p>
+        <div class="slide-body">
+          <div class="permission-intro">
+            <h2 id="h-permission">Agents will need clear permission boundaries.</h2>
+            <p class="forecast-lead">Match autonomy to the consequences of the action.</p>
+          </div>
+          <figure class="permission-example">
+            <figcaption>Example: a meeting invitation</figcaption>
+            <div class="permission-boundary">
+              <div class="permission-preparation">
+                <h3>The agent prepares</h3>
+                <ul><li>Suggest a meeting time</li><li>Draft an editable invite</li></ul>
+              </div>
+              <div class="permission-confirmation">
+                <h3>The person decides</h3>
+                <p>Confirm before sending the invitation.</p>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <footer class="slide-foot"><a href="https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/" target="_blank" rel="noopener">Design guidance / Google People + AI Guidebook</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Not every action needs the same level of permission. An agent can suggest a meeting time and prepare an editable invitation. Sending it affects other people, so this example asks the person to confirm first.”</p>
+          <p>“Make that decision specific: ‘Send to 12 guests’ is clearer than ‘Continue’. For costly or hard-to-reverse actions, show the consequence before commitment. If permission is ongoing, explain its limits and how to revoke it.”</p>
+          <p><strong>Ask.</strong> “Would you let an agent rearrange a draft itinerary? What about paying a change fee?” Pause for reactions. “The difference is about consequence, reversibility and trust.”</p>
+          <p><strong>Next.</strong> “Even when the rules and permissions are clear, we still need to test whether the experience works in people’s actual circumstances.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper forecast" id="market-coverage" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-market-coverage">
+        <p class="folio">2027 forecast / Global products</p>
+        <div class="slide-body">
+          <h2 id="h-market-coverage">AI products need testing in real-world conditions.</h2>
+          <p class="forecast-lead">What works in one market may fail in another.</p>
+          <dl class="forecast-conditions">
+            <div><dt>Language</dt><dd>Use the words and language mixes people actually use.</dd></div>
+            <div><dt>Connection</dt><dd>Interrupt the task and try to resume it.</dd></div>
+            <div><dt>Local workflow</dt><dd>Check approvals and where people get help.</dd></div>
+          </dl>
+        </div>
+        <footer class="slide-foot"><a href="https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx" target="_blank" rel="noopener">ITU / Facts and Figures, 3 Nov 2026</a><a href="https://www.gsma.com/newsroom/press-release/gsma-warns-of-emerging-global-ai-divide-as-three-billion-people-remain-offline-and-smartphone-component-costs-soar/" target="_blank" rel="noopener">GSMA / Mobile internet connectivity</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “A flow that works in a well-connected demo may fail in a different language, on another device, or when the connection drops. Translation alone is not the whole test.”</p>
+          <p>“Listen to the language mixes and local terms people actually use. Interrupt a task and see whether they can return to the same state. Check local approvals, payment methods and support routes where they matter.”</p>
+          <p><strong>Try it.</strong> “Test one real user task under two conditions together, such as a mixed-language request and a lost connection. Involve someone who knows the language and context.” The connectivity sources are background about internet access, not counts of AI users.</p>
+          <p><strong>Next.</strong> “Let’s put these ideas together in a simple booking exercise.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper photo-spread booking-exercise" id="booking-question" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-booking">
+        <p class="folio">Fictional exercise / 1 of 2</p>
+        <div class="slide-body spread ">
+          <div class="spread-left"><h2 id="h-booking">“Book a quiet table for four at 7.”</h2>
+            <p class="slide-lead">Only 7:30 is available. There’s a ₹1,000 deposit.</p>
+            <p class="case-question">What can the assistant do on its own?</p></div>
+          <div class="spread-right"><figure class="editorial-image booking-ai-art"><picture><source media="(min-width: 791px) and (min-aspect-ratio: 6/5)" srcset="assets/booking-ai-art-panel.png"><img src="assets/booking-ai-art-cropped.png" alt="Blue collage showing a pixelated interface surrounded by human figures."></picture></figure></div>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Set up the fictional scenario.</strong> “You ask an assistant to book a quiet table for four at 7. There’s no table at 7, but 7:30 is available. It requires a ₹1,000 deposit. The restaurant accepts requests for quiet seating, but cannot guarantee it.”</p>
+          <p><strong>Ask.</strong> “What can the assistant do on its own? Take 30 seconds and write one sentence it should say before booking.” Invite one or two answers, or take a quick vote: book, hold or ask.</p>
+          <p>Notice whether anyone assumes the table can be held, or describes quiet seating as guaranteed. Mention that the deposit has cancellation terms.</p>
+          <p><strong>Next.</strong> “Here’s one way to make the decision clear.”</p>
+          <p>The booking scenario is fictional.</p>
+        </aside>
+      </article>
+
+      <article class="slide paper blue-wash booking-answer" id="booking-answer" data-section="2027 outlook" data-minutes="3" aria-labelledby="h-booking-answer">
+        <p class="folio">Fictional exercise / 2 of 2</p>
+        <div class="slide-body spread ">
+          <div class="spread-left"><h2 id="h-booking-answer">Ask before booking.</h2></div>
+          <div class="spread-right">
+            <blockquote class="example-text example-panel"><p>“<strong>7:30</strong> is available. I can request a quiet table. The <strong>₹1,000 deposit becomes nonrefundable after 5&nbsp;pm.</strong> <strong>Book?</strong>”</p></blockquote></div>
+        </div>
+        <footer class="slide-foot"><span>5 pm local time on the booking date.</span></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Read the example aloud.</strong> “7:30 is available. I can request a quiet table. The ₹1,000 deposit becomes nonrefundable after 5 pm. Book?”</p>
+          <p><strong>Explain.</strong> “The time changed, so we ask. Quiet seating is a request, not a promise. The deposit condition is visible before the person decides. In a real product, also show the restaurant, date, relevant time zone, full terms and a way to change or decline.”</p>
+          <p>“After approval, the booking is pending until the provider confirms it. If a payment attempt times out, check the actual status before allowing another payable action. Give the person a reference and a way to get help.”</p>
+          <p><strong>Next.</strong> “How do we turn those decisions into the way our teams actually work?”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper photo-spread" id="workflow" data-section="2027 outlook" data-minutes="4" data-alias="brief" aria-labelledby="h-workflow">
+        <p class="folio">03 / Design practice</p>
+        <div class="slide-body spread workflow-spread">
+          <div class="spread-left"><h2 id="h-workflow">Start with one user task.</h2><dl class="ledger workflow-ledger">
+              <div><dt>Brief it</dt><dd>Give the agent an outcome, a source and a limit.</dd></div>
+              <div><dt>Try it</dt><dd>Compare the prototype with the current flow.</dd></div>
+              <div><dt>Review it</dt><dd>Test the hard cases and record the decision.</dd></div>
+            </dl></div>
+          <div class="spread-right"><figure class="editorial-image"><img src="assets/design-practice-brain.jpg" alt="A brain image selected in a design workspace, with a cursor beside it."></figure></div>
+        </div>
+        <footer class="slide-foot"><a href="https://help.figma.com/hc/en-us/articles/40219873508247-Workflow-lab-Code-to-canvas" target="_blank" rel="noopener">Further reading / Figma code-to-canvas workflow lab</a><a href="https://www.figma.com/blog/2026-ai-report/" target="_blank" rel="noopener">Figma’s 2026 collaboration research</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Start small: choose one user task, not an entire product. Agree on the person’s goal and use a real research finding or support signal to frame the problem.”</p>
+          <p><strong>Brief it.</strong> “Tell the agent the desired outcome, the approved source of information and the limits. For example: help an invited teammate who cannot use single sign-on. Include valid and expired invitations, a keyboard-only path and anything that requires human approval.”</p>
+          <p><strong>Try it.</strong> “Ask for meaningfully different approaches, then compare them with the current flow using the same constraints. A simple improvement to the existing experience may be better than adding AI.”</p>
+          <p><strong>Review it.</strong> “Walk through the prototype with an engineer, check the difficult cases and involve users when you need to understand their behavior. Record the decision, what you rejected and what could change your mind. Give the agent only the access it needs and review its changes.”</p>
+          <p><strong>Next.</strong> “Before we get excited by the demo, let’s decide what passing actually means.”</p>
+          <p><a href="https://www.figma.com/blog/config-2026-recap/" target="_blank" rel="noopener">Signal / Figma skills, connectors and attachments</a></p>
+        </aside>
+      </article>
+
+      <article class="slide paper evaluation-slide" id="evaluation" data-section="2027 outlook" data-minutes="3" aria-labelledby="h-evaluation">
+        <p class="folio">Practice / Testing</p>
+        <div class="slide-body evaluation-layout">
+          <div class="evaluation-intro">
+            <h2 id="h-evaluation">Write the test before the demo.</h2>
+            <p>Define what needs to happen before you judge the prototype.</p>
+          </div>
+          <section class="evaluation-case" aria-labelledby="evaluation-case-title">
+            <h3 id="evaluation-case-title">File-sharing test</h3>
+            <dl>
+              <div><dt>Situation</dt><dd>Two people have the same name.</dd></div>
+              <div><dt>Task</dt><dd>Share a file with the intended person.</dd></div>
+              <div><dt>Pass condition</dt><dd>The user can distinguish the recipients and confirm the right person before sharing.</dd></div>
+            </dl>
+          </section>
+        </div>
+        <footer class="slide-foot"><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">W3C / WCAG 2.2</a><a href="https://doi.org/10.1145/3772363.3799364" target="_blank" rel="noopener">CHI EA 2026 / Semantic accessibility</a></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “A convincing demo is not the same as a passing test. Write down the situation, the task and what someone must actually be able to do.”</p>
+          <p>“Here, two people have the same name. The task is to share a file with the intended person. The pass condition is that the user can distinguish them and confirm the right recipient before sharing.”</p>
+          <p>“Also test a repeated action and an outdated policy. Keep a small set of cases and run them again when the model, prompt, data or policy changes. An agent can suggest tests; the team owns the expected result.”</p>
+          <p>“Combine automated accessibility checks with keyboard and screen-reader task testing. A valid label can still be confusing to the person hearing it.”</p>
+          <p><strong>Ask.</strong> “Take 30 seconds: what is one observable pass condition for a risky step in your product?”</p>
+          <p><strong>Next.</strong> “One easy-to-miss step is what happens while the person waits.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper" id="craft" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-craft">
+        <p class="folio">Practice / Status and feedback</p>
+        <div class="slide-body">
+          <h2 id="h-craft">Make waiting clear.</h2>
+          <ol class="steps craft-steps">
+            <li><span aria-hidden="true" class="step-dot">○</span><h3>Export queued</h3><p>You can leave this page.</p></li>
+            <li><span aria-hidden="true" class="step-dot">◐</span><h3>Preparing CSV</h3><p>Check back in Exports.</p></li>
+            <li><span aria-hidden="true" class="step-dot">●</span><h3>Export ready</h3><p>Download the file.</p></li>
+          </ol>
+        </div>
+        <footer class="slide-foot"><a href="https://www.w3.org/TR/WCAG22/#status-messages" target="_blank" rel="noopener">W3C / Status messages</a><span>Example / Asynchronous export</span></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “Let’s return to the export example. We designed the rule for when a file is ready. Now let’s design the experience of waiting.”</p>
+          <p>“First, the service acknowledges the request: ‘Export queued’. Then the person can check back while the CSV is being prepared. Only when the file exists and is available do we say ‘Export ready’.”</p>
+          <p>“If the request times out before we know whether it was received, say the status is unknown and check before retrying. Keep the status somewhere the person can find after leaving the page.”</p>
+          <p><strong>Test.</strong> “Ask someone to start an export, leave and return. Can they tell what happened? Announce important updates accessibly without moving their keyboard focus.”</p>
+          <p><strong>Next.</strong> “All of this review and correction takes time. So how should we measure the work?”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper measurement-slide" id="measurement" data-section="2027 outlook" data-minutes="3" aria-labelledby="h-measure">
+        <p class="folio">Practice / Measuring the work</p>
+        <div class="slide-body">
+          <h2 id="h-measure">A faster draft isn’t always a faster approval.</h2>
+          <p class="measurement-lead">This example includes time spent reviewing and reworking.</p>
+          <figure class="time-chart">
+            <figcaption class="sr-only">Illustrative example: minutes to approval</figcaption>
+            <ul class="time-legend" aria-label="Time breakdown">
+              <li><span class="time-key draft" aria-hidden="true"></span>Draft</li>
+              <li><span class="time-key review" aria-hidden="true"></span>Review</li>
+              <li><span class="time-key rework" aria-hidden="true"></span>Rework</li>
+            </ul>
+            <dl class="time-rows">
+              <div class="time-row">
+                <dt>Without AI</dt>
+                <dd class="time-stack baseline"><span class="sr-only">Draft 30 minutes, review 10 minutes, rework 5 minutes.</span>
+                  <span class="draft" aria-hidden="true">30</span><span class="review" aria-hidden="true">10</span><span class="rework" aria-hidden="true">5</span>
+                </dd>
+                <dd class="time-total">45 min</dd>
+              </div>
+              <div class="time-row">
+                <dt>With AI</dt>
+                <dd class="time-stack assisted"><span class="sr-only">Draft 8 minutes, review 18 minutes, rework 24 minutes.</span>
+                  <span class="draft" aria-hidden="true">8</span><span class="review" aria-hidden="true">18</span><span class="rework" aria-hidden="true">24</span>
+                </dd>
+                <dd class="time-total">50 min</dd>
+              </div>
+            </dl>
+          </figure>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “These numbers are illustrative, not results from a study. Without AI, this example takes 45 minutes to approval: 30 to draft, 10 to review and 5 to rework. With AI, the draft takes only 8 minutes, but review and rework bring the total to 50.”</p>
+          <p>“The point is not that AI makes work slower. It’s that a faster first draft does not automatically mean a faster accepted result. Someone may spend extra time checking assumptions or fixing subtle behavior.”</p>
+          <p><strong>Try it.</strong> “Compare similar tasks with the same acceptance criteria. Count everyone’s review and correction time, not just the person drafting. Repeat the comparison as the team learns. Also track user-facing failures and recovery separately.”</p>
+          <p><strong>Next.</strong> “Here is a simple process for putting those ideas into practice.”</p>
+        </aside>
+      </article>
+
+      <article class="slide dark roadmap" id="skills" data-section="2027 outlook" data-minutes="3" data-alias="quarterly-review" aria-labelledby="h-skills">
+        <p class="folio">Practice / A practical process</p>
+        <div class="slide-body">
+          <h2 id="h-skills">From task to repeatable practice.</h2>
+          <ol class="practice-flow">
+            <li><span class="practice-node" aria-hidden="true">1</span><h3>Find a useful task</h3><p>Baseline the work, compare tools and observe users.</p></li>
+            <li><span class="practice-node" aria-hidden="true">2</span><h3>Improve the flow</h3><p>Write rules, design recovery and test accessibility.</p></li>
+            <li><span class="practice-node" aria-hidden="true">3</span><h3>Run a small pilot</h3><p>Set limits, try the flow and review failures.</p></li>
+            <li><span class="practice-node" aria-hidden="true">4</span><h3>Make it repeatable</h3><p>Retest, hand over and share what you learned.</p></li>
+          </ol>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Set up.</strong> “This is a process, not a rigid timeline. You can start with one prototype and move at the pace your team can support.”</p>
+          <p><strong>1. Find a useful task.</strong> “Choose a recurring problem. Record how it works today, where the rework happens and what a better outcome would be.”</p>
+          <p><strong>2. Improve the flow.</strong> “Write the important behavior rules. Design the failure and recovery paths. Test accessibility and a relevant language or local condition.”</p>
+          <p><strong>3. Run a small pilot.</strong> “Set permission boundaries and name someone who can pause it. Review real failures and decide whether to expand, limit or stop.”</p>
+          <p><strong>4. Make it repeatable.</strong> “Retest after changes. Give the brief and tests to a teammate, and share both what worked and what didn’t.”</p>
+          <p><strong>Next.</strong> “This way of working also changes what is valuable to show in a portfolio.”</p>
+        </aside>
+      </article>
+
+      <article class="slide paper portfolio-slide" id="portfolio-2027" data-section="2027 outlook" data-minutes="2" aria-labelledby="h-portfolio">
+        <p class="folio">Practice / Portfolio in 2027</p>
+        <div class="slide-body">
+          <div>
+            <h2 id="h-portfolio">What belongs in a 2027 portfolio?</h2>
+            <p class="portfolio-lead">Show how you think, build and evaluate, not just the final screens.</p>
+          </div>
+          <dl class="portfolio-evidence">
+            <div><dt>Context</dt><dd>The problem, audience and constraints.</dd></div>
+            <div><dt>Judgment</dt><dd>Your role, trade-offs and key decisions.</dd></div>
+            <div><dt>Evidence</dt><dd>Tests and any AI use and checks.</dd></div>
+            <div><dt>Outcome</dt><dd>Results, limitations and what you learned.</dd></div>
+          </dl>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Say.</strong> “My recommendation for a 2027 portfolio: show more than the final screens. Help someone understand how you think, what you made and how you know whether it worked. Different hiring teams will still value different things.”</p>
+          <p>“Start with context: the problem, people and constraints. Then show your judgment: your role, a trade-off and why you chose one direction over another.”</p>
+          <p>“Include evidence, such as a prototype, research observation or test result. If you used AI, explain what it helped with, what you changed and how you checked it. Finish with the actual outcome and what you learned.”</p>
+          <p>“Be honest about limitations. Anonymize confidential work, and label a concept as a concept rather than implying it shipped.”</p>
+          <p><strong>Next.</strong> “Whether or not you are updating a portfolio, there is one small experiment you can take away today.”</p>
+        </aside>
+      </article>
+
+      <article class="slide dark turn closing-thought chapter-blue" id="closing" data-section="2027 outlook" data-minutes="1" aria-labelledby="h-closing">
+        <p class="folio">Practice / First experiment</p>
+        <div class="slide-body">
+          <div class="turn-header"><h2 id="h-closing">Find one moment people get stuck.</h2></div>
+          <ul class="closing-prompts">
+            <li>What happened?</li>
+            <li>What can they do?</li>
+            <li>How will you test it?</li>
+          </ul>
+        </div>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Close the loop.</strong> “Remember the access request from the beginning? A useful design would tell me that my request exists, that approval is still pending, and what I can do if the owner is unavailable. Then we would test whether someone can actually find that route.”</p>
+          <p><strong>Invite reflection.</strong> “Think of one moment people get stuck in your own product. What happened? What can they do next? How will you test it?” Give the room a few seconds.</p>
+          <p>“Take those three questions into one conversation with your team. That is a practical place to start designing beyond the interface.”</p>
+          <p><strong>Next.</strong> “Thank you. Let’s open it up for questions.”</p>
+        </aside>
+      </article>
+
+      <article class="slide dark turn questions" id="questions" data-section="Q&amp;A" data-minutes="10" aria-labelledby="h-questions">
+        <p class="folio">04 / Q&amp;A</p>
+        <div class="slide-body">
+          <div class="turn-header"><h2 id="h-questions">Q&amp;A<span class="accent">.</span></h2>
+            <p>What would you trust an agent to do?</p>
+            <section class="qa-contact" aria-labelledby="qa-contact-title">
+              <h3 id="qa-contact-title">Keep in touch</h3>
+              <dl>
+                <div><dt>Website</dt><dd><a href="https://www.tejj.in/" target="_blank" rel="noopener">tejj.in</a></dd></div>
+                <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/tejj/" target="_blank" rel="noopener">linkedin.com/in/tejj</a></dd></div>
+              </dl>
+            </section>
+          </div>
+          <figure class="speaker-portrait qa-portrait">
+            <img src="assets/tejj-portrait.webp" alt="Tejj in profile, surrounded by hand-drawn illustrations about design and creativity.">
+          </figure>
+        </div>
+        <footer class="slide-foot"><span>Thank you</span></footer>
+        <aside class="speaker-notes" hidden>
+          <p><strong>Invite questions.</strong> “What would you trust an agent to do? Tell me about a product situation and the decision you’re facing.” Repeat each question for the room before answering.</p>
+          <p><strong>If the room is quiet.</strong> “Which part of your current workflow would you happily delegate? Where would you want the agent to stop and ask?”</p>
+          <p><strong>Keep an eye on time.</strong> Use roughly eight minutes for questions and the final two to reflect on a theme from the discussion. Revisit the first experiment: identify one moment where people get stuck and test the next step.</p>
+          <p><strong>Finish.</strong> Thank the audience and the IxDF Hyderabad hosts. Invite people to connect through the links on the slide and point them to the Sources panel for further reading.</p>
+        </aside>
+      </article>
+    </main>
+
+    <nav class="controls" aria-label="Presentation controls">
+      <div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+      <div class="controls-inner">
+        <div class="control-group">
+          <button id="index-button" type="button" aria-haspopup="dialog" title="Slide index (I)"><span class="list-icon" aria-hidden="true"></span><span>Slides</span></button>
+          <button id="sources-button" type="button" aria-haspopup="dialog">Sources</button>
+        </div>
+        <div class="control-group transport">
+          <button id="previous" type="button" class="direction" aria-label="Previous slide" title="Previous slide (←)">&#8592;</button>
+          <output id="counter" aria-live="off" aria-label="Slide number">01 / 20</output>
+          <button id="next" type="button" class="direction" aria-label="Next slide" title="Next slide (→)">&#8594;</button>
+        </div>
+        <div class="control-group control-right">
+          <button id="notes-button" type="button" aria-expanded="false" aria-controls="notes" title="Speaker notes (N)">Notes</button>
+          <button id="present-button" type="button" title="Fullscreen (F)"><span class="full-icon" aria-hidden="true"></span><span id="present-text">Present</span></button>
+        </div>
+      </div>
+    </nav>
+
+    <aside id="notes" class="notes-panel" aria-labelledby="note-title" hidden tabindex="-1">
+      <div class="notes-heading">
+        <div><p id="note-time"></p><h2 id="note-title">Speaker notes</h2></div>
+        <button id="close-notes" type="button" class="close-button" aria-label="Close speaker notes">×</button>
+      </div>
+      <div id="notes-body" class="notes-body"></div>
+      <div class="notes-actions"><button type="button" id="presenter-button">Open presenter window</button></div>
+    </aside>
+    <p id="announcement" class="sr-only" role="status"></p>
+
+    <dialog id="index-dialog" aria-labelledby="index-title">
+      <div class="dialog-heading"><div><h2 id="index-title">Slides</h2><p id="duration"></p></div><form method="dialog"><button aria-label="Close slide index" class="close-button">×</button></form></div>
+      <div id="slide-index"></div>
+      <p class="shortcuts"><kbd>←</kbd> <kbd>→</kbd> Navigate <kbd>F</kbd> Present <kbd>N</kbd> Notes <kbd>I</kbd> Index <kbd>R</kbd> Replay motion</p>
+    </dialog>
+
+    <dialog id="sources-dialog" aria-labelledby="sources-title">
+      <div class="dialog-heading"><div><h2 id="sources-title">Sources &amp; image credits</h2><p>Public evidence checked through 12 December 2026</p></div><form method="dialog"><button aria-label="Close sources" class="close-button">×</button></form></div>
+      <div class="source-list" id="source-list">
+        <p>The linked releases, studies and standards support the 2026 recap and inform the 2027 forecasts. The proposed methods and fictional examples are part of the keynote.</p>
+        <div id="source-links"></div>
+        <h3>Visuals</h3>
+        <p>The original Unicode compositions were made for this deck. The photographs are locally bundled under the <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a>. The pictured locations illustrate the talk and do not depict the fictional booking.</p>
+      </div>
+    </dialog>
+  </div>
+</body>
+</html>
